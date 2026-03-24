@@ -1,0 +1,5 @@
+physics phy123
+chemistry chem123
+maths maths123
+english eng123
+computer comp123
